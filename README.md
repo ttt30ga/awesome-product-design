@@ -201,6 +201,7 @@ Feel free to [add something interesting](contributing.md) by pull request.
 #### Tools
 - [WAVE](https://wave.webaim.org/) - Web Accessibility Evaluation Tool.
 - [Contrast Ratio](https://6220119.github.io/contrast-ratio/#/black-on-white) - A tool to calculate the contrast ratio between any two valid CSS colors.
+- [myonlinetools.top Color Contrast & Design Studio](https://myonlinetools.top/tools/color-contrast-checker/) - Free browser-local WCAG 2.1 color contrast checker paired with LCh color wheel, CSS gradient/shadow builders, and SVG optimizer (no signup).
 - [Snook](https://snook.ca/technical/colour_contrast/colour.html#fg=515A5F,bg=FFFFFF) - Colour Contrast Check.
 
 ## Writing
