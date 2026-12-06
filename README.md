@@ -190,6 +190,7 @@ Feel free to [add something interesting](contributing.md) by pull request.
 #### Tools
 - [Lottie](https://airbnb.design/lottie/) - Easily add high-quality animation to any native app.
 - [Keynotopia](https://keynotopia.com/) - Keynotopia transforms Keynote and PowerPoint into the best rapid prototyping tools for creating mobile, web and desktop UI mockups.
+- [Kling AI](https://kling.ai/) - Generative AI video and image platform with a remote MCP server for turning static UI frames and storyboards into motion prototypes.
 
 ## Accessibility
 #### Articles
