@@ -134,6 +134,7 @@ Feel free to [add something interesting](contributing.md) by pull request.
 - [Design Principles FTW](https://www.designprinciplesftw.com/) - The biggest collection of Design Principles on the Internet.
 - [Awesome Design Systems](https://github.com/alexpate/awesome-design-systems) - Curated list of design systems, patterns libraries, and everything in between.
 - [Awesome Sketch](https://github.com/diessica/awesome-sketch) - Curated list of awesome Sketch videos, articles, plugins, whatever, for designers, developers, or neither.
+- [Everyone's Design](https://everyonesdesign.pages.dev/) - Reference archive of 76 brand design systems: colour palettes, type scales, component styles and radius scales, each downloadable as CSS custom properties or JSON design tokens.
 #### Icons
 - [Icon Finder](https://www.iconfinder.com/) - Search through 1,739,045 icons or browse 42,226 icon sets.
 - [We Love Icon Font](https://weloveiconfonts.com/) - This is a free & open source icon fonts hosting service.
