@@ -153,6 +153,7 @@ Feel free to [add something interesting](contributing.md) by pull request.
 - [Color Hunt](https://colorhunt.co/) - Color Hunt is a social platform for everyone who love colors.
 - [Atmos](https://atmos.style/) - Everything you need to create color palettes
 - [Branition Colors](https://branition.com/colors) - Hand-curated collection of color palettes best fitted for branding.
+- [Pik](https://actnow.dev/pik) - Native macOS menu bar screen color picker with palette management and CSS, OKLCH, and SwiftUI copy formats.
 
 #### Stock Images
 - [Unsplash](https://unsplash.com/) - Free (do whatever you want) - high-resolution photos.
