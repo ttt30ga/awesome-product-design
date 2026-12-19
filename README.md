@@ -186,6 +186,7 @@ Feel free to [add something interesting](contributing.md) by pull request.
 - [Framer](https://framer.com/) - All-in-one design workflow.
 - [Proto](https://proto.io/) - Create fully-interactive high-fidelity prototypes that look and work exactly like your app should. No coding required.
 - [ProtoPie](https://www.protopie.io) - ProtoPie is the easiest prototyping tool to build advanced, highly interactive prototypes.
+- [Kite (kite.new)](https://kite.new) - Agent-first design tool where humans and AI agents edit the same HTML/CSS canvas; hosted MCP server.
 
 #### Tools
 - [Lottie](https://airbnb.design/lottie/) - Easily add high-quality animation to any native app.
