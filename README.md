@@ -48,6 +48,7 @@ Feel free to [add something interesting](contributing.md) by pull request.
 ###### Competitive Analysis
 - [Xtensio](https://xtensio.com/how-to-create-a-competitive-analysis/) - How To: Create A Competitive Analysis.
 - [Hootsuite](https://blog.hootsuite.com/the-ultimate-competitive-analysis-template/) - Competitive Analysis Template To Help You Outsmart The Competition.
+- [Maestro Ad Watch](https://maestrogtm.com/ad-watch/): Compare how two competitors describe their products in LinkedIn or Meta ads.
 ###### Job to be Done
 - [Intercom](https://blog.intercom.com/using-job-stories-design-features-ui-ux/) - Designing features using Job Stories.
 - [JTBD](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27) - Replacing The User Story With The Job Story.
