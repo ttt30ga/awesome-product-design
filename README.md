@@ -128,6 +128,7 @@ Feel free to [add something interesting](contributing.md) by pull request.
 - [Huge](https://hugeinc.github.io/styleguide/index.html) - Tool to make creating and maintaining styleguides easy.
 - [Figma Bootstrap 5 UI Kit](https://themeselection.com/products/free-figma-bootstrap-ui-kit/) - UI Kit comprising 300+ organized Bootstrap 5 components built with atomic design system & auto layout. 
 - [Sketch Bootstrap 5 UI Kit](https://themeselection.com/products/free-sketch-bootstrap-ui-kit/) - UI Kit comprising 300+ organized Bootstrap 5 components built with atomic design system & smart layout.
+- [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Free native Rust interface design editor that opens local .fig files, exports 8 code targets, and runs coding agents directly on the open canvas (source-available, PolyForm Shield).
 
 ## Visual
 #### Resources
