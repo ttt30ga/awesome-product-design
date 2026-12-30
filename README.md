@@ -170,6 +170,7 @@ Feel free to [add something interesting](contributing.md) by pull request.
 - [Polarr](https://photoeditor.polarr.co/) - Photo Editor.
 - [Licecap](https://www.cockos.com/licecap/) - Simple animated screen captures.
 - [Hand Brake](https://handbrake.fr/) - HandBrake is a tool for converting video from nearly any format to a selection of modern, widely supported codecs.
+- [LobbyClip Photo Layout](https://www.lobbyclip.com/): Combine two photos into a free PNG casting board without an account; separate AI video generation is paid.
 
 ## Prototype
 #### Articles
