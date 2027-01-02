@@ -172,7 +172,6 @@ Feel free to [add something interesting](contributing.md) by pull request.
 - [Hand Brake](https://handbrake.fr/) - HandBrake is a tool for converting video from nearly any format to a selection of modern, widely supported codecs.
 - [Cotton](https://www.heycotton.app/screen-recording) - Chrome extension that removes stumbles and hides private details in screen recordings, then makes a version for each person.
 
-
 ## Prototype
 #### Articles
 - [The 12 Principles](https://the12principles.tumblr.com/) - The 12 basic principles of animation were developed by the ‘old men’ of Walt Disney Studios.
